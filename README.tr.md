@@ -4,7 +4,7 @@
 
 GraphQL API'm için React yönetim paneli (2020): yöneticiler, içerikler ve dosya yöneticisi; Apollo Client ve React Bootstrap ile.
 
-> **Durum:** Arşivlendi. 2020 tarihli başlangıç şablonu; kayıt için duruyor, artık geliştirilmiyor.
+> **Durum:** 2020 tarihli başlangıç şablonu; kayıt için duruyor, artık geliştirilmiyor.
 
 Nisan 2020'de [graphql-api-mongodb](https://github.com/furkancelik/graphql-api-mongodb)'nin yönetim arayüzü olarak yazdım; iki repo aynı gece açıldı. [react-admin-v0.1](https://github.com/furkancelik/react-admin-v0.1)'e göre AdminLTE ve jQuery'yi bırakıp React Bootstrap üzerine kendi SCSS temamı yazdım; arayüz durumunu (flash mesajlar, tema) ayrı bir store yerine Apollo'nun yerel önbelleğinde tuttum. Arayüz Türkçe, uygulama `/admin` yolu altında çalışıyor.
 

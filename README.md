@@ -4,7 +4,7 @@
 
 React admin panel for my GraphQL API (2020): admin users, posts and a file manager, built with Apollo Client and React Bootstrap.
 
-> **Status:** Archived. Boilerplate from 2020, kept for reference; no longer maintained.
+> **Status:** Boilerplate from 2020, kept for reference; no longer maintained.
 
 I wrote this in April 2020 as the admin front end of [graphql-api-mongodb](https://github.com/furkancelik/graphql-api-mongodb); the two repositories were created on the same night. Compared with [react-admin-v0.1](https://github.com/furkancelik/react-admin-v0.1) it drops AdminLTE and jQuery for my own SCSS theme on React Bootstrap, and keeps UI state (flash messages, theme) in Apollo's local cache instead of a separate store. The UI is in Turkish and the app runs under the `/admin` path.
 
